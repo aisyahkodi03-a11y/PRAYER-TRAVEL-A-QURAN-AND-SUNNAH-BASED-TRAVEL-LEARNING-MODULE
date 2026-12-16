@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prayer Travel: A Quran and Sunnah-Based Travel Learning Module</title>
+<meta name="theme-color" content="#0b6b4f">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Amiri&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar">
+  <button id="bToc" type="button">&#9776; Contents</button>
+  <label class="jump">Page <input id="jump" type="number" min="1" value="1"></label>
+  <span class="grow"></span>
+  <button id="bLang" type="button">BM</button>
+  <button id="fsDown" class="fsb" type="button" aria-label="Decrease text size" title="Smaller text">A&#8722;</button>
+  <button id="fsUp" class="fsb" type="button" aria-label="Increase text size" title="Larger text">A+</button>
+  <span id="fsLive" class="sronly" aria-live="polite"></span>
+</div>
+<div id="stage">
+  <div id="book"></div>
+</div>
+<div id="foot">
+  <div id="nv">
+    <button id="bHome" type="button">&#8962; Home</button>
+    <button id="prev" type="button">&#8249; Previous</button>
+    <span id="ind">Page 1</span>
+    <button id="next" type="button">Next &#8250;</button>
+    <button id="bQuiz" type="button">&#9998; Quiz</button>
+    <button id="bListen" type="button">&#128266; Listen</button>
+  </div>
+  <div id="prog"><span id="progf"></span></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
